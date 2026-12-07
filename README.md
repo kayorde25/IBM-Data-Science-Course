@@ -19,6 +19,11 @@ All notebooks are in [`applied-data-science-capstone/`](applied-data-science-cap
 | 6b | Interactive dashboard with Plotly Dash | [06b-spacex-dash-app.ipynb](applied-data-science-capstone/06b-spacex-dash-app.ipynb) (notebook with tasks, screenshots and insights) and [06b-spacex_dash_app.py](applied-data-science-capstone/06b-spacex_dash_app.py) (the app) |
 | 7 | Machine learning prediction | [07-SpaceX-Machine-Learning-Prediction-Part-5.ipynb](applied-data-science-capstone/07-SpaceX-Machine-Learning-Prediction-Part-5.ipynb) |
 
+### Final presentation
+The capstone report presents the methods, results, insights and conclusions in the IBM template.
+- [Data Science Capstone Project Report.pdf](presentation/Data%20Science%20Capstone%20Project%20Report.pdf)
+- [Data Science Capstone Project Report.pptx](presentation/Data%20Science%20Capstone%20Project%20Report.pptx)
+
 ### Notes
 - GitHub cannot display the interactive Folium maps. Open notebook 6 in Colab and run all cells to see them.
 - To run the dashboard: open notebook 6b in Colab and run all cells, or `pip install pandas dash plotly`, then `python 06b-spacex_dash_app.py` and open http://127.0.0.1:8050.
