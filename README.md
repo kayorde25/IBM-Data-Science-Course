@@ -16,12 +16,13 @@ All notebooks are in [`applied-data-science-capstone/`](applied-data-science-cap
 | 4 | Exploratory data analysis with SQL | [04-jupyter-labs-eda-sql-coursera_sqllite.ipynb](applied-data-science-capstone/04-jupyter-labs-eda-sql-coursera_sqllite.ipynb) |
 | 5 | Exploratory data analysis with visualisation | [05-jupyter-labs-eda-dataviz.ipynb](applied-data-science-capstone/05-jupyter-labs-eda-dataviz.ipynb) |
 | 6 | Interactive visual analytics with Folium | [06-lab-jupyter-launch-site-location.ipynb](applied-data-science-capstone/06-lab-jupyter-launch-site-location.ipynb) |
-| 6b | Interactive dashboard with Plotly Dash | [06b-spacex_dash_app.py](applied-data-science-capstone/06b-spacex_dash_app.py) |
+| 6b | Interactive dashboard with Plotly Dash | [06b-spacex-dash-app.ipynb](applied-data-science-capstone/06b-spacex-dash-app.ipynb) (notebook with tasks, screenshots and insights) and [06b-spacex_dash_app.py](applied-data-science-capstone/06b-spacex_dash_app.py) (the app) |
 | 7 | Machine learning prediction | [07-SpaceX-Machine-Learning-Prediction-Part-5.ipynb](applied-data-science-capstone/07-SpaceX-Machine-Learning-Prediction-Part-5.ipynb) |
 
 ### Notes
 - GitHub cannot display the interactive Folium maps. Open notebook 6 in Colab and run all cells to see them.
-- To run the dashboard: `pip install pandas dash plotly`, then `python 06b-spacex_dash_app.py` and open http://127.0.0.1:8050.
+- To run the dashboard: open notebook 6b in Colab and run all cells, or `pip install pandas dash plotly`, then `python 06b-spacex_dash_app.py` and open http://127.0.0.1:8050.
+- Screenshots of the running dashboard are in [`dashboard-screenshots/`](applied-data-science-capstone/dashboard-screenshots).
 
 ### Tools
 Python, pandas, NumPy, requests, BeautifulSoup, SQLite (SQL magic), Matplotlib, Seaborn, Folium, Plotly Dash, scikit-learn.
